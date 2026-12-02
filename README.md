@@ -118,10 +118,10 @@ Crafting unique UI/UX experiences across different themes and functionalities.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎵 Sithira Puthiri Cinematic UI</h3>
-      <p>A liquid glassmorphism music player featuring precise HTML5 audio seeking logic and perfectly synchronized LRC lyrics parsing.</p>
+      <h3>ISAI — Sai Abhyankkar Discography</h3>
+      <p>Sai Abhyankkar discography showcase (Independent Singles, O.M. - Operation Mole, Dude), GitHub Releases CDN streaming, synchronized lyrics, aur clean UI.</p>
       <a href="https://sithira-puthiri.naishalpnadiya988.workers.dev/">
-        <img src="https://img.shields.io/badge/Launch_Cinematic_UI-8B5CF6?style=for-the-badge&logo=apple-music&logoColor=white" alt="Launch Sithira Puthiri">
+        <img src="https://img.shields.io/badge/Launch_Cinematic_UI-8B5CF6?style=for-the-badge&logo=apple-music&logoColor=white" alt="LAUNCH ISAI">
       </a>
     </td>
     <td width="50%" valign="top">
