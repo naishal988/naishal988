@@ -83,7 +83,7 @@ Crafting unique UI/UX experiences across different themes and functionalities.
   <tr>
     <td width="50%" valign="top">
       <h3>👨‍💻 Main Portfolio Website</h3>
-      <p>My central developer portfolio featuring custom 3D web elements, smooth GSAP animations, and a highly optimized dark-mode UI.</p>
+      <p>My central developer portfolio built with glassmorphism / Liquid Glass UI and eye-tracking WebGL effects.</p>
       <br>
       <a href="https://naishal988.naishalpnadiya988.workers.dev/">
         <img src="https://img.shields.io/badge/Launch_Portfolio-000000?style=for-the-badge&logo=rocket&logoColor=white" alt="Launch Portfolio">
@@ -109,7 +109,7 @@ Crafting unique UI/UX experiences across different themes and functionalities.
     </td>
     <td width="50%" valign="top">
       <h3>🌾 Pongal Festival Showcase</h3>
-      <p>A culturally vibrant landing page engineered with scroll-triggered animations and dynamic, festive web elements.</p>
+      <p>Built with Paper Morphism, layered depth, scroll-triggered animations, and cultural/festive elements.</p>
       <br>
       <a href="https://pongal.naishalpnadiya988.workers.dev/">
         <img src="https://img.shields.io/badge/Launch_Showcase-F59E0B?style=for-the-badge&logo=sparkles&logoColor=white" alt="Launch Pongal Festival">
@@ -119,17 +119,17 @@ Crafting unique UI/UX experiences across different themes and functionalities.
   <tr>
     <td width="50%" valign="top">
       <h3>ISAI — Sai Abhyankkar Discography</h3>
-      <p>Sai Abhyankkar discography showcase (Independent Singles, O.M. - Operation Mole, Dude), GitHub Releases CDN streaming, synchronized lyrics, aur clean UI.</p>
+      <p>Interactive Sai Abhyankkar discography and music player featuring his songs, dynamic cover-art ambient lighting, and synchronized lyrics.</p>
       <a href="https://sithira-puthiri.naishalpnadiya988.workers.dev/">
         <img src="https://img.shields.io/badge/Launch_Cinematic_UI-8B5CF6?style=for-the-badge&logo=apple-music&logoColor=white" alt="LAUNCH ISAI">
       </a>
     </td>
     <td width="50%" valign="top">
-      <h3>🎵 Akhiyaan Gulaab Music UI</h3>
-      <p>A custom-built immersive web visualizer featuring sleek playback controls, synced lyrics, and cinematic UI styling.</p>
+      <h3>🎵 Teri Baaton Mein Aisa Uljha Jiya — Album Player</h3>
+      <p>React-based music player converted from the Akhiyaan Gulaab HTML player for the <i>Teri Baaton Mein Aisa Uljha Jiya</i> soundtrack, featuring cover-extracted color themes, smart buffering, and synchronized lyrics.</p>
       <br>
       <a href="https://akhiyaan-gulaab.naishalpnadiya988.workers.dev/">
-        <img src="https://img.shields.io/badge/Launch_Music_UI-FA2D48?style=for-the-badge&logo=apple-music&logoColor=white" alt="Launch Akhiyaan Gulaab">
+        <img src="https://img.shields.io/badge/Launch_Album_Player-FA2D48?style=for-the-badge&logo=react&logoColor=white" alt="Launch Album Player">
       </a>
     </td>
   </tr>
