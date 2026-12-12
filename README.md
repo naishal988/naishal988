@@ -60,6 +60,22 @@ A dedicated collaborative software initiative co-founded with my partner, Sruthi
 <table width="100%">
   <tr>
     <td width="100%" valign="top">
+      <h3>🩺 MedLens (HackOdisha 6.0)</h3>
+      <p>Mobile-first Spatial PWA that decodes printed medical lab reports with local PII auto-masking, deterministic biomarker range bars, and regional voice summaries across 11 Indian languages.</p>
+      <ul>
+        <li>👨‍💻 <b>Lead Developer:</b> Naishal Nadiya</li>
+      </ul>
+      <br>
+      <a href="https://medlens.naishalpnadiya988.workers.dev/">
+        <img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Live Demo">
+      </a>
+      <a href="https://github.com/naishal988/Medlens_Hackodisha_Project">
+        <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%" valign="top">
       <h3>🛡️ PhishGuard ZK (Extension & Web)</h3>
       <p>A multi-layered phishing detection engine featuring a Zero-Knowledge Browser Extension that neutralizes zero-day threats in real-time.</p>
       <ul>
