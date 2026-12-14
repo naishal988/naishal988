@@ -100,12 +100,12 @@ def draw_centered_text(text: str, img_size: int) -> Image.Image:
     return img
 
 def make_logos() -> dict[str, Image.Image]:
-    """Generate custom NS and NEXUS text logos."""
+    """Generate custom M and Melomix text logos."""
     LOGOS.mkdir(parents=True, exist_ok=True)
     size = 400
     logos = {
-        "ns": draw_centered_text("NS", size),
-        "nexus": draw_centered_text("NEXUS", size)
+        "m": draw_centered_text("M", size),
+        "melomix": draw_centered_text("Melomix", size)
     }
 
     for name, image in logos.items():
@@ -459,7 +459,12 @@ def main() -> None:
         }
         for name, points in sampled.items():
             np.save(DATA / f"{name}-{theme}.npy", points)
-        svg = render_svg(theme, portraits[theme], sampled, rng)
+        # Map new logo keys to expected keys in render_svg
+        logo_points = {
+            "ns": sampled["m"],
+            "nexus": sampled["melomix"]
+        }
+        svg = render_svg(theme, portraits[theme], logo_points, rng)
         output = ASSETS / f"banner-{theme}.v9.svg"
         output.write_text(svg, encoding="utf-8")
         byte_size = output.stat().st_size
