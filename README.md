@@ -29,7 +29,27 @@
 
 ## ⚡ About The Developer
 
-I build secure, scalable systems at the intersection of **Cybersecurity**, **AI**, and **Advanced Web Development**. While my core lies in Zero-Knowledge architecture and robust Linux backend environments, my true creative outlet is **Frontend Engineering**. I specialize in crafting high-performance, visually immersive web experiences—from architecting full-fledged Web Desktop Operating Systems (macOS Golden Gate) to designing liquid glassmorphism UIs, cinematic audio visualizers, and interactive hacker terminals. I love pushing the boundaries of DOM manipulation and modern UI/UX to bring complex ideas to life.
+I build secure, scalable systems at the intersection of **Cybersecurity**, **AI**, and **Advanced Web Development**. While my core lies in Zero-Knowledge architecture and robust Linux backend environments, my true creative outlet is **Frontend Engineering** and **Mobile UI**. Currently, my active flagship project is **Melomix**, alongside crafting high-performance, visually immersive web experiences—from architecting Web Desktop Operating Systems (macOS Golden Gate) to designing liquid glassmorphism UIs, cinematic audio visualizers, and interactive 3D workstations.
+
+---
+
+### 🎵 Melomix
+An Android music streaming app built with **Kotlin & Jetpack Compose**, designed around an Apple Music-inspired dark liquid-glass UI.
+
+- **Playback & Queue:** Apple-style Queue controls (`Shuffle`, `Repeat`, `Infinity ∞`) with proper `Repeat One` precedence over autoplay.
+- **Offline Ready:** Downloaded tracks with cached animated artwork and synced `.lrc` lyrics.
+- **Smart Auto-Updater:** Non-blocking background release checks (30s post-launch) gated strictly by newer version + `.apk` asset, with manual refresh in Settings and notifications.
+
+**Links:** [Releases & APK Updates](https://github.com/naishal988/music_player_assets/releases) • [Repository](https://github.com/naishal988/music_player_assets) • [Report Issue](https://github.com/naishal988/music_player_assets/issues)
+
+---
+
+###  macOS Golden Gate (WebOS)
+A high-fidelity, architecture-grade Web Desktop Operating System built with React, TypeScript & Vite. Features full window lifecycle management, Mission Control multitasking, MediaPipe Vision AI gestures in FaceTime, and GPU-composited liquid glassmorphism.
+
+<a href="https://macos.naishalpnadiya988.workers.dev/">
+  <img src="https://img.shields.io/badge/Launch_macOS_Golden_Gate-0071E3?style=for-the-badge&logo=apple&logoColor=white" alt="Launch macOS Golden Gate">
+</a>
 
 ---
 
@@ -97,20 +117,12 @@ Crafting unique UI/UX experiences across different themes and functionalities.
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td width="100%" valign="top">
       <h3>👨‍💻 Main Portfolio Website</h3>
       <p>My central developer portfolio built with glassmorphism / Liquid Glass UI and eye-tracking WebGL effects.</p>
       <br>
       <a href="https://naishal988.naishalpnadiya988.workers.dev/">
         <img src="https://img.shields.io/badge/Launch_Portfolio-000000?style=for-the-badge&logo=rocket&logoColor=white" alt="Launch Portfolio">
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <h3> macOS Golden Gate (WebOS)</h3>
-      <p>A high-fidelity, architecture-grade Web Desktop Operating System built with React, TypeScript & Vite. Features full window lifecycle management, Mission Control multitasking, MediaPipe Vision AI gestures in FaceTime, and GPU-composited liquid glassmorphism.</p>
-      <br>
-      <a href="https://macos.naishalpnadiya988.workers.dev/">
-        <img src="https://img.shields.io/badge/Launch_macOS_Golden_Gate-0071E3?style=for-the-badge&logo=apple&logoColor=white" alt="Launch macOS Golden Gate">
       </a>
     </td>
   </tr>
