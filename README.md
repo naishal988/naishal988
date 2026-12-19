@@ -126,6 +126,9 @@ Crafting unique UI/UX experiences across different themes and functionalities.
       </a>
     </td>
   </tr>
+</table>
+
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h3>Naishal Nadiya — 3D Architecture Studio</h3>
